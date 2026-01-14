@@ -1,0 +1,50 @@
+
+
+@media (max-width: 1199px) and (min-width: 1px) {
+		div#navbarsEkela {
+    box-shadow: 0px 0px 12px 0px rgb(0 0 0 / 30%) !important;
+    width: 100%;
+}
+}
+
+
+@media (max-width: 927px) and (min-width: 1px) {
+	.row.form-group-login.form-settings-updatemenuoption .col-5 {
+    width: 100%;
+    text-align: center;
+}
+
+.row.form-group-login.form-settings-updatemenuoption .col-2 {
+    position: relative;
+    right: 0;
+    left: 0;
+    margin: auto;
+    width: 100%;
+}
+
+form#answers_update_form .row .col-6 {
+    width: 100%;
+}
+}
+
+
+@media (max-width: 452px) and (min-width: 1px) {
+.row.form-group-login .form-check-inline {
+    display: table-cell;
+    margin-right: 1rem;
+}
+
+.row.form-group-login span.badge.rounded-pill.bg-info.text-dark {
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+}
+
+@media (max-width: 287px) and (min-width: 1px) {
+
+div#items_container19 .row .col-11 {
+    width: 70%;
+}
+
+}

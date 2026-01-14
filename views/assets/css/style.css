@@ -1,0 +1,80 @@
+@media (max-width: 1199px) and (min-width: 1px) {
+		div#navbarsEkela {
+    box-shadow: 0px 0px 12px 0px rgb(0 0 0 / 30%) !important;
+    width: 100%;
+}
+}
+
+
+form#myform .col-auto.d-none.d-lg-block img {
+    height: auto;
+     padding-top: 16px;
+    padding-right: 14px;
+	width: 190px;
+}
+
+.form-group-login .row.justify-content-start .col-sm-6 input {
+    max-width: 100% !IMPORTANT;
+}
+
+.form-group-login input#br__answer_value_add0 {
+    max-width: 100% !IMPORTANT;
+}
+
+.form-group-login .form-floating.mb-3 input {
+    max-width: 100% !important;
+}
+
+.btn-group.prevnext-btn button {
+    width: 100px !IMPORTANT;
+}
+
+.table-responsive-sm table.lead-invoice-list {
+    padding: 0px !IMPORTANT;
+    width: 100%;
+}
+
+
+.row.form-group-login.form-settings-updatemenuoption .form-check-input {
+    border-radius: 50% !important;
+    height: 15px !important;
+    width: 15px !important;
+    padding: 10px !important;
+}
+
+
+.row.form-group-login.form-settings-updatemenuoption .form-check-input:checked {
+
+    background-color: #0d6efd;
+}
+
+body .settings .form-group-login.form-settings-updatemenuoption small {
+    top: -5px !important;
+    font-size: 15px !important;
+}
+
+
+body .settings .form-group-login.form-settings-updatemenuoption [type="checkbox"] {
+
+    height: 20px !important;
+    width: 20px !important;
+}
+
+.btn_red {
+	background:linear-gradient(to bottom, #cc0000 0%,#f90000 100%);
+	color:#FFF;
+}
+
+.btn-blue_ {
+    background: #1b65a2;
+    background: -moz-linear-gradient(top, #1b65a2 0%, #1c77a8 100%);
+    background: -webkit-linear-gradient(top, #1b65a2 0%,#1c77a8 100%);
+    background: linear-gradient(to bottom, #1b65a2 0%,#1c77a8 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#1b65a2', endColorstr='#1c77a8',GradientType=0 );
+    -webkit-transition: all 0.3s ease;
+    -moz-transition: all 0.3s ease;
+    -ms-transition: all 0.3s ease;
+    -o-transition: all 0.3s ease;
+    transition: all 0.3s ease;
+    color: #fff;
+}
